@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aura Farming — technology and knowledge for resilient, productive farms." />
+  <title>Aura Farming | Growing better, together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="header">
+    <a href="#home" class="brand" aria-label="Aura Farming home"><span class="brand-mark">✦</span><span>AURA<br><em>FARMING</em></span></a>
+    <nav class="nav" id="nav"><a href="#about">Our purpose</a><a href="#solutions">Solutions</a><a href="#support">Support</a></nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Change website colour">◐ <span>Theme</span></button>
+      <button class="login-button" id="openLogin">Member login <span>→</span></button>
+      <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span>Rooted in possibility</p>
+        <h1>Where every<br><i>field</i> has a future.</h1>
+        <p class="hero-text">Aura Farming brings practical knowledge, smart tools and dependable support to the people cultivating tomorrow.</p>
+        <div class="hero-actions"><a href="#solutions" class="button primary">Explore farming solutions <span>↗</span></a><button class="text-button" id="heroLogin">I’m a member <span>→</span></button></div>
+        <div class="metrics"><div><strong>15K<span>+</span></strong><small>Growers connected</small></div><div><strong>24/7</strong><small>Support when needed</small></div><div><strong>4.8<span>/5</span></strong><small>Member experience</small></div></div>
+      </div>
+      <div class="hero-art reveal delay">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="field-lines"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="leaf leaf-one">⌇</div><div class="leaf leaf-two">⌇</div>
+        <div class="art-card"><span class="pulse"></span><div><small>Today’s growing thought</small><strong>Small actions, stronger soil.</strong></div><span>→</span></div>
+        <p class="art-caption">A fresh perspective<br>for every season.</p>
+      </div>
+    </section>
+
+    <section class="statement" id="about">
+      <p class="eyebrow centered"><span></span>About Aura Farming <span></span></p>
+      <h2>Good farming is not just a practice.<br>It’s a <i>promise</i> to the future.</h2>
+      <p>Aura Farming Company Ltd. supports farming communities with approachable guidance and digital-first services. We believe better decisions begin with clear information, thoughtful tools, and people who are ready to help.</p>
+    </section>
+
+    <section class="solutions" id="solutions">
+      <div class="section-head"><div><p class="eyebrow"><span></span>Made for the field</p><h2>Support that grows<br>with you.</h2></div><p>Simple ways to learn, plan and get the help you need—wherever you are in your growing journey.</p></div>
+      <div class="solution-grid">
+        <article class="solution-card card-green"><span class="card-number">01</span><div class="icon">⌁</div><h3>Growing guidance</h3><p>Practical, season-aware information to help you make confident choices for your land.</p><a href="#support">Discover more <span>→</span></a></article>
+        <article class="solution-card card-sand"><span class="card-number">02</span><div class="icon">◒</div><h3>Smart farm tools</h3><p>Clear, useful digital tools designed to make everyday farm management feel simpler.</p><a href="#support">Discover more <span>→</span></a></article>
+        <article class="solution-card card-clay"><span class="card-number">03</span><div class="icon">✦</div><h3>Human support</h3><p>When something needs attention, our support team is here to help you move forward.</p><a href="#support">Get support <span>→</span></a></article>
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <div class="support-intro"><p class="eyebrow"><span></span>We’re here to help</p><h2>Something on<br>your <i>mind?</i></h2><p>Tell us what’s happening and we’ll guide you to the right next step. For account or service assistance, create a support ticket below.</p><a href="mailto:samakshkumar33@gmail.com">samakshkumar33@gmail.com <span>↗</span></a></div>
+      <form class="ticket-form" id="ticketForm">
+        <div class="form-title"><span class="form-leaf">✦</span><div><h3>Create a support ticket</h3><p>We’ll get back to you as soon as we can.</p></div></div>
+        <div class="form-row"><label>Your name<input required name="name" placeholder="Enter your name" /></label><label>Email address<input required type="email" name="email" placeholder="you@example.com" /></label></div>
+        <label>What can we help with?<select required name="topic"><option value="" disabled selected>Select a topic</option><option>Account or login</option><option>Farm tools or guidance</option><option>Website feedback</option><option>Something else</option></select></label>
+        <label>Tell us a little more<textarea required name="message" rows="4" placeholder="Describe your question or issue..."></textarea></label>
+        <button class="button primary submit" type="submit">Send support ticket <span>→</span></button>
+        <p class="form-note">By submitting, you agree that Aura Farming may contact you about this request.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a href="#home" class="brand"><span class="brand-mark">✦</span><span>AURA<br><em>FARMING</em></span></a><p>© <span id="year"></span> Aura Farming Company Ltd. All rights reserved.</p><div><a href="#about">About</a><a href="#support">Contact</a><button id="footerTheme">Change colours ◐</button></div></footer>
+
+  <div class="modal" id="loginModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><section class="login-panel" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><button class="close" data-close aria-label="Close login">×</button><p class="eyebrow"><span></span>Member access</p><h2 id="loginTitle">Welcome back.</h2><p>Sign in to access your Aura Farming account.</p><form id="loginForm"><label>Email address<input type="email" required placeholder="you@example.com" /></label><label>Password<input type="password" required placeholder="Enter your password" /></label><button class="button primary submit" type="submit">Log in <span>→</span></button></form><p class="login-help">New to Aura Farming? <a href="#support" data-close>Contact our team</a></p></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
